@@ -1,0 +1,560 @@
+event_id,team,driver_no,driver_name,laps_completed,best_lap_time,quali_gap_leader,quali_gap_interval,lap_rank,lap_set_at
+2025_1_Q1,MP Motorsport,64,Maya Weug,12,2:03.379,0,0,1,14:28:32
+2025_1_Q1,PREMA Racing,28,Doriane Pin,12,2:03.876,0.497,0.497,1,14:18:49
+2025_1_Q1,MP Motorsport,12,Alba Hurup Larsen,11,2:04.006,0.627,0.13,1,14:29:20
+2025_1_Q1,Campos Racing,14,Chloe Chambers,12,2:04.083,0.704,0.077,1,14:16:00
+2025_1_Q1,Campos Racing,21,Alisha Palmowski,12,2:04.143,0.764,0.06,1,14:35:53
+2025_1_Q1,MP Motorsport,25,Joanne Ciconte,11,2:04.146,0.767,0.003,1,14:31:49
+2025_1_Q1,Rodin Motorsport,5,Emma Felbermayr,12,2:04.227,0.848,0.081,1,14:34:26
+2025_1_Q1,PREMA Racing,3,Nina Gademan,11,2:04.258,0.879,0.031,1,14:31:43
+2025_1_Q1,PREMA Racing,78,Tina Hausmann,11,2:04.309,0.93,0.051,1,14:30:50
+2025_1_Q1,Rodin Motorsport,27,Chloe Chong,13,2:04.579,1.2,0.27,1,14:28:27
+2025_1_Q1,Rodin Motorsport,20,Ella Lloyd,12,2:04.763,1.384,0.184,1,14:27:28
+2025_1_Q1,Hitech TGR,2,Nicole Havrda,12,2:04.811,1.432,0.048,1,14:32:33
+2025_1_Q1,Campos Racing,18,Rafaela Ferreira,12,2:04.917,1.538,0.106,1,14:29:49
+2025_1_Q1,ART Grand Prix,22,Aurelia Nobels,13,2:05.152,1.773,0.235,1,14:23:09
+2025_1_Q1,ART Grand Prix,7,Courtney Crone,13,2:05.251,1.872,0.099,1,14:31:37
+2025_1_Q1,Hitech TGR,11,Aiva Anagnostiadis,12,2:05.323,1.944,0.072,1,14:30:54
+2025_1_Q1,Hitech TGR,24,Shi Wei,11,2:06.665,3.286,1.342,1,14:12:12
+2025_2_Q1,Campos Racing,14,Chloe Chambers,11,2:04.320,0,0,1,22:03:29
+2025_2_Q1,PREMA Racing,28,Doriane Pin,10,2:04.575,0.255,0.255,1,22:03:42
+2025_2_Q1,MP Motorsport,64,Maya Weug,12,2:04.844,0.524,0.269,1,22:07:11
+2025_2_Q1,Campos Racing,21,Alisha Palmowski,11,2:04.864,0.544,0.02,1,22:01:14
+2025_2_Q1,MP Motorsport,12,Alba Hurup Larsen,13,2:04.874,0.554,0.01,1,22:03:15
+2025_2_Q1,PREMA Racing,78,Tina Hausmann,10,2:04.973,0.653,0.099,1,22:05:50
+2025_2_Q1,Rodin Motorsport,20,Ella Lloyd,13,2:05.081,0.761,0.108,1,22:07:51
+2025_2_Q1,Rodin Motorsport,5,Emma Felbermayr,13,2:05.189,0.869,0.108,1,22:01:27
+2025_2_Q1,PREMA Racing,3,Nina Gademan,10,2:05.380,1.06,0.191,1,22:06:34
+2025_2_Q1,Rodin Motorsport,27,Chloe Chong,13,2:05.524,1.204,0.144,1,22:05:15
+2025_2_Q1,MP Motorsport,25,Joanne Ciconte,13,2:05.757,1.437,0.233,1,22:07:52
+2025_2_Q1,ART Grand Prix,22,Aurelia Nobels,13,2:05.976,1.656,0.219,1,22:08:34
+2025_2_Q1,Campos Racing,18,Rafaela Ferreira,11,2:06.213,1.893,0.237,1,21:52:44
+2025_2_Q1,ART Grand Prix,7,Courtney Crone,13,2:06.390,2.07,0.177,1,22:06:31
+2025_2_Q1,Hitech TGR,2,Nicole Havrda,12,2:06.893,2.573,0.503,1,22:08:06
+2025_2_Q1,Hitech TGR,11,Aiva Anagnostiadis,13,2:07.098,2.778,0.205,1,22:04:19
+2025_2_Q1,Hitech TGR,4,Farah AlYousef,12,2:10.219,5.899,3.121,1,22:02:48
+2025_3_Q1,Campos Racing,14,Chloe Chambers,9,2:00.458,0,0,1,10:29:08
+2025_3_Q1,Campos Racing,21,Alisha Palmowski,12,2:00.476,0.018,0.018,1,10:29:09
+2025_3_Q1,PREMA Racing,28,Doriane Pin,8,2:00.529,0.071,0.053,1,10:29:26
+2025_3_Q1,Rodin Motorsport,20,Ella Lloyd,4,2:00.534,0.076,0.005,1,10:29:41
+2025_3_Q1,ART Grand Prix,57,Lia Block,10,2:00.742,0.284,0.208,1,10:29:22
+2025_3_Q1,ART Grand Prix,22,Aurelia Nobels,10,2:01.469,1.011,0.727,1,10:29:26
+2025_3_Q1,Campos Racing,18,Rafaela Ferreira,12,2:01.673,1.215,0.204,1,10:29:11
+2025_3_Q1,Rodin Motorsport,5,Emma Felbermayr,4,2:01.761,1.303,0.088,1,10:29:29
+2025_3_Q1,PREMA Racing,78,Tina Hausmann,7,2:01.845,1.387,0.084,1,10:29:29
+2025_3_Q1,MP Motorsport,64,Maya Weug,11,2:02.234,1.776,0.389,1,10:29:18
+2025_3_Q1,ART Grand Prix,7,Courtney Crone,11,2:02.563,2.105,0.329,1,10:29:24
+2025_3_Q1,MP Motorsport,12,Alba Hurup Larsen,13,2:02.697,2.239,0.134,1,10:29:20
+2025_3_Q1,PREMA Racing,3,Nina Gademan,8,2:02.738,2.28,0.041,1,10:29:35
+2025_3_Q1,Rodin Motorsport,27,Chloe Chong,4,2:03.133,2.675,0.395,1,10:29:39
+2025_3_Q1,Hitech TGR,90,Ava Dobson,12,2:03.664,3.206,0.531,1,10:29:32
+2025_3_Q1,Hitech TGR,2,Nicole Havrda,11,2:03.851,3.393,0.187,1,10:29:30
+2025_3_Q1,MP Motorsport,25,Joanne Ciconte,13,2:04.933,4.475,1.082,1,10:29:24
+2025_3_Q1,Hitech TGR,11,Aiva Anagnostiadis,12,2:04.972,4.514,0.039,1,10:29:33
+2025_4_Q1,Campos Racing,14,Chloe Chambers,17,1:38.125,0,0,1,18:53:56
+2025_4_Q1,Campos Racing,21,Alisha Palmowski,18,1:38.430,0.305,0.305,1,19:00:28
+2025_4_Q1,PREMA Racing,28,Doriane Pin,16,1:38.603,0.478,0.173,1,18:54:38
+2025_4_Q1,Rodin Motorsport,20,Ella Lloyd,17,1:38.882,0.757,0.279,1,18:54:51
+2025_4_Q1,PREMA Racing,78,Tina Hausmann,16,1:38.914,0.789,0.032,1,18:59:43
+2025_4_Q1,Rodin Motorsport,5,Emma Felbermayr,18,1:38.939,0.814,0.025,1,19:00:30
+2025_4_Q1,PREMA Racing,3,Nina Gademan,16,1:39.044,0.919,0.105,1,18:56:14
+2025_4_Q1,Rodin Motorsport,27,Chloe Chong,17,1:39.128,1.003,0.084,1,19:00:10
+2025_4_Q1,Campos Racing,18,Rafaela Ferreira,17,1:39.156,1.031,0.028,1,19:00:30
+2025_4_Q1,ART Grand Prix,57,Lia Block,17,1:39.162,1.037,0.006,1,19:00:34
+2025_4_Q1,MP Motorsport,25,Joanne Ciconte,18,1:39.300,1.175,0.069,1,18:58:18
+2025_4_Q1,MP Motorsport,12,Alba Hurup Larsen,16,1:39.393,1.268,0.093,1,18:58:58
+2025_4_Q1,ART Grand Prix,22,Aurelia Nobels,18,1:39.600,1.475,0.207,1,18:53:38
+2025_4_Q1,Hitech TGR,8,Mathilda Paatz,17,1:39.718,1.593,0.118,1,19:00:58
+2025_4_Q1,MP Motorsport,64,Maya Weug,15,1:39.727,1.602,0.009,1,18:58:43
+2025_4_Q1,ART Grand Prix,7,Courtney Crone,17,1:40.579,2.454,0.852,1,18:55:47
+2025_4_Q1,Hitech TGR,11,Aiva Anagnostiadis,17,1:41.323,3.198,0.744,1,18:59:30
+2025_4_Q1,Hitech TGR,2,Nicole Havrda,17,1:41.654,3.529,0.331,1,18:56:09
+2025_5_Q1,MP Motorsport,64,Maya Weug,12,1:38.834,0,0,1,11:04:38
+2025_5_Q1,Campos Racing,21,Alisha Palmowski,12,1:38.873,0.039,0.039,1,11:03:30
+2025_5_Q1,Rodin Motorsport,20,Ella Lloyd,15,1:38.963,0.129,0.09,1,11:04:30
+2025_5_Q1,Campos Racing,14,Chloe Chambers,12,1:39.114,0.28,0.151,1,11:03:16
+2025_5_Q1,PREMA Racing,28,Doriane Pin,14,1:39.125,0.291,0.011,1,11:04:32
+2025_5_Q1,ART Grand Prix,57,Lia Block,15,1:39.126,0.292,0.001,1,11:04:14
+2025_5_Q1,PREMA Racing,78,Tina Hausmann,14,1:39.550,0.716,0.424,1,11:04:27
+2025_5_Q1,PREMA Racing,3,Nina Gademan,14,1:39.585,0.751,0.035,1,11:04:26
+2025_5_Q1,Hitech TGR,86,Esmee Kosterman,15,1:39.633,0.799,0.048,1,11:04:34
+2025_5_Q1,Rodin Motorsport,5,Emma Felbermayr,13,1:39.998,1.164,0.365,1,11:01:39
+2025_5_Q1,Campos Racing,18,Rafaela Ferreira,11,1:40.011,1.177,0.013,1,11:03:45
+2025_5_Q1,Rodin Motorsport,27,Chloe Chong,15,1:40.209,1.375,0.198,1,11:04:52
+2025_5_Q1,ART Grand Prix,7,Courtney Crone,14,1:40.453,1.619,0.244,1,11:04:25
+2025_5_Q1,MP Motorsport,12,Alba Hurup Larsen,13,1:40.482,1.648,0.029,1,11:03:15
+2025_5_Q1,Hitech TGR,2,Nicole Havrda,15,1:40.601,1.767,0.119,1,11:04:37
+2025_5_Q1,MP Motorsport,25,Joanne Ciconte,13,1:41.114,2.28,0.513,1,11:04:50
+2025_5_Q1,ART Grand Prix,22,Aurelia Nobels,8,1:48.805,9.971,7.691,1,10:34:44
+2025_6_Q1,MP Motorsport,64,Maya Weug,11,2:03.453,0,0,1,19:33:56
+2025_6_Q1,PREMA Racing,28,Doriane Pin,12,2:03.495,0.042,0.042,1,19:40:00
+2025_6_Q1,Campos Racing,14,Chloe Chambers,12,2:03.642,0.189,0.147,1,19:34:14
+2025_6_Q1,Rodin Motorsport,20,Ella Lloyd,12,2:04.184,0.731,0.542,1,19:33:39
+2025_6_Q1,Hitech TGR,60,Lisa Billard,13,2:04.353,0.9,0.169,1,19:21:24
+2025_6_Q1,Rodin Motorsport,5,Emma Felbermayr,12,2:04.377,0.924,0.024,1,19:33:34
+2025_6_Q1,ART Grand Prix,22,Aurelia Nobels,12,2:04.673,1.22,0.296,1,19:34:55
+2025_6_Q1,ART Grand Prix,57,Lia Block,12,2:04.680,1.227,0.007,1,19:35:02
+2025_6_Q1,MP Motorsport,12,Alba Hurup Larsen,11,2:04.804,1.351,0.124,1,19:34:31
+2025_6_Q1,Rodin Motorsport,27,Chloe Chong,11,2:04.854,1.401,0.05,1,19:36:11
+2025_6_Q1,PREMA Racing,3,Nina Gademan,11,2:04.917,1.464,0.063,1,19:38:05
+2025_6_Q1,MP Motorsport,25,Joanne Ciconte,12,2:04.924,1.471,0.007,1,19:38:48
+2025_6_Q1,PREMA Racing,78,Tina Hausmann,11,2:05.186,1.733,0.262,1,19:34:02
+2025_6_Q1,Campos Racing,18,Rafaela Ferreira,12,2:05.324,1.871,0.138,1,19:34:26
+2025_6_Q1,Hitech TGR,9,Megan Bruce,13,2:05.325,1.872,0.001,1,19:37:04
+2025_6_Q1,ART Grand Prix,7,Courtney Crone,12,2:05.441,1.988,0.116,1,19:34:34
+2025_6_Q1,Hitech TGR,2,Nicole Havrda,13,2:06.114,2.661,0.673,1,19:39:55
+2025_6_Q1,Campos Racing,21,Alisha Palmowski,2,2:12.356,8.903,6.242,1,19:05:06
+2025_7_Q1,Campos Racing,14,Chloe Chambers,14,2:06.538,0,0,1,22:02:54
+2025_7_Q1,Campos Racing,21,Alisha Palmowski,13,2:06.918,0.38,0.38,1,22:00:44
+2025_7_Q1,MP Motorsport,12,Alba Hurup Larsen,12,2:06.935,0.397,0.017,1,22:02:12
+2025_7_Q1,PREMA Racing,28,Doriane Pin,14,2:06.978,0.44,0.043,1,22:02:49
+2025_7_Q1,MP Motorsport,64,Maya Weug,12,2:07.194,0.656,0.216,1,21:57:57
+2025_7_Q1,PREMA Racing,78,Tina Hausmann,14,2:07.574,1.036,0.38,1,21:54:18
+2025_7_Q1,Rodin Motorsport,5,Emma Felbermayr,14,2:07.966,1.428,0.392,1,21:58:38
+2025_7_Q1,PREMA Racing,3,Nina Gademan,14,2:07.987,1.449,0.021,1,22:02:58
+2025_7_Q1,Campos Racing,18,Rafaela Ferreira,14,2:07.999,1.461,0.012,1,22:03:03
+2025_7_Q1,Rodin Motorsport,20,Ella Lloyd,13,2:08.153,1.615,0.154,1,22:02:15
+2025_7_Q1,MP Motorsport,25,Joanne Ciconte,13,2:08.182,1.644,0.029,1,22:03:38
+2025_7_Q1,ART Grand Prix,57,Lia Block,13,2:08.412,1.874,0.23,1,22:02:18
+2025_7_Q1,ART Grand Prix,22,Aurelia Nobels,13,2:08.641,2.103,0.229,1,22:02:21
+2025_7_Q1,Hitech TGR,56,Rachel Robertson,12,2:08.730,2.192,0.089,1,21:48:07
+2025_7_Q1,ART Grand Prix,7,Courtney Crone,14,2:09.043,2.505,0.313,1,22:01:32
+2025_7_Q1,Rodin Motorsport,27,Chloe Chong,13,2:09.044,2.506,0.001,1,22:00:54
+2025_7_Q1,Hitech TGR,15,Payton Westcott,12,2:09.534,2.996,0.49,1,22:02:07
+2025_7_Q1,Hitech TGR,2,Nicole Havrda,12,2:10.173,3.635,0.639,1,22:02:06
+2024_1_Q1,PREMA Racing,28,Doriane Pin,13,2:03.472,0,0,1,
+2024_1_Q1,Rodin Motorsport,9,Abbi Pulling,13,2:04.257,0.785,0.785,1,
+2024_1_Q1,PREMA Racing,64,Maya Weug,13,2:04.530,1.058,0.273,1,
+2024_1_Q1,Campos Racing,30,Nerea Martí,10,2:04.899,1.427,0.369,1,
+2024_1_Q1,ART Grand Prix,16,Bianca Bustamante,13,2:04.937,1.465,0.038,1,
+2024_1_Q1,Rodin Motorsport,3,Lola Lovinfosse,12,2:04.972,1.5,0.035,1,
+2024_1_Q1,ART Grand Prix,57,Lia Block,12,2:05.087,1.615,0.115,1,
+2024_1_Q1,Campos Racing,14,Chloe Chambers,10,2:05.192,1.72,0.105,1,
+2024_1_Q1,ART Grand Prix,22,Aurelia Nobels,13,2:05.315,1.843,0.123,1,
+2024_1_Q1,Rodin Motorsport,17,Jessica Edgar,13,2:05.364,1.892,0.049,1,
+2024_1_Q1,PREMA Racing,19,Tina Hausmann,13,2:05.413,1.941,0.049,1,
+2024_1_Q1,Campos Racing,15,Carrie Schreiner,10,2:05.665,2.193,0.252,1,
+2024_1_Q1,MP Motorsport,8,Hamda Al Qubaisi,11,2:05.997,2.525,0.332,1,
+2024_1_Q1,PREMA Racing,18,Reema Juffali,12,2:06.112,2.64,0.115,1,
+2024_1_Q1,MP Motorsport,88,Amna Al Qubaisi,11,2:06.163,2.691,0.051,1,
+2024_1_Q1,MP Motorsport,7,Emely de Heus,11,2:06.276,2.804,0.113,1,
+2024_1_Q1,PREMA Racing,28,Doriane Pin,13,2:03.699,-,-,2,
+2024_1_Q1,Rodin Motorsport,9,Abbi Pulling,13,2:04.383,0.684,0.684,2,
+2024_1_Q1,PREMA Racing,64,Maya Weug,13,2:04.715,1.016,0.332,2,
+2024_1_Q1,Rodin Motorsport,3,Lola Lovinfosse,12,2:05.059,1.36,0.344,2,
+2024_1_Q1,Campos Racing,30,Nerea Martí,10,2:05.176,1.477,0.117,2,
+2024_1_Q1,Campos Racing,14,Chloe Chambers,10,2:05.449,1.75,0.273,2,
+2024_1_Q1,PREMA Racing,19,Tina Hausmann,13,2:05.512,1.813,0.063,2,
+2024_1_Q1,ART Grand Prix,22,Aurelia Nobels,13,2:05.513,1.814,0.001,2,
+2024_1_Q1,Rodin Motorsport,17,Jessica Edgar,13,2:05.562,1.863,0.049,2,
+2024_1_Q1,ART Grand Prix,16,Bianca Bustamante,13,2:05.619,1.92,0.057,2,
+2024_1_Q1,Campos Racing,15,Carrie Schreiner,10,2:05.685,1.986,0.066,2,
+2024_1_Q1,MP Motorsport,8,Hamda Al Qubaisi,11,2:06.110,2.411,0.425,2,
+2024_1_Q1,ART Grand Prix,57,Lia Block,12,2:06.198,2.499,0.088,2,
+2024_1_Q1,MP Motorsport,88,Amna Al Qubaisi,11,2:06.207,2.508,0.009,2,
+2024_1_Q1,PREMA Racing,18,Reema Juffali,12,2:06.278,2.579,0.071,2,
+2024_1_Q1,MP Motorsport,7,Emely de Heus,11,2:06.283,2.584,0.005,2,
+2024_2_Q1,Rodin Motorsport,9,Abbi Pulling,15,1:58.507,0,0,1,10:51:23
+2024_2_Q1,PREMA Racing,28,Doriane Pin,14,1:59.081,0.574,0.574,1,10:50:33
+2024_2_Q1,MP Motorsport,8,Hamda Al Qubaisi,13,1:59.096,0.589,0.015,1,10:49:43
+2024_2_Q1,ART Grand Prix,16,Bianca Bustamante,13,1:59.115,0.608,0.019,1,10:54:11
+2024_2_Q1,PREMA Racing,64,Maya Weug,13,1:59.307,0.8,0.192,1,10:53:19
+2024_2_Q1,Campos Racing,30,Nerea Martí,14,1:59.349,0.842,0.042,1,10:49:41
+2024_2_Q1,Campos Racing,14,Chloe Chambers,14,1:59.378,0.871,0.029,1,10:47:42
+2024_2_Q1,ART Grand Prix,22,Aurelia Nobels,13,1:59.429,0.922,0.051,1,10:56:13
+2024_2_Q1,PREMA Racing,19,Tina Hausmann,13,1:59.591,1.084,0.162,1,10:55:21
+2024_2_Q1,Rodin Motorsport,3,Lola Lovinfosse,15,1:59.607,1.1,0.016,1,10:52:08
+2024_2_Q1,Rodin Motorsport,17,Jessica Edgar,15,1:59.688,1.181,0.081,1,10:53:18
+2024_2_Q1,ART Grand Prix,57,Lia Block,14,1:59.713,1.206,0.025,1,10:56:21
+2024_2_Q1,Campos Racing,15,Carrie Schreiner,14,1:59.932,1.425,0.219,1,10:55:54
+2024_2_Q1,MP Motorsport,7,Emely de Heus,14,1:59.938,1.431,0.006,1,10:56:17
+2024_2_Q1,MP Motorsport,88,Amna Al Qubaisi,14,2:00.019,1.512,0.081,1,10:48:28
+2024_2_Q1,PREMA Racing,77,Courtney Crone,13,2:00.306,1.799,0.287,1,10:51:08
+2024_2_Q1,Rodin Motorsport,9,Abbi Pulling,15,1:58.714,0,0,2,10:49:25
+2024_2_Q1,ART Grand Prix,16,Bianca Bustamante,13,1:59.122,0.408,0.408,2,10:47:55
+2024_2_Q1,PREMA Racing,28,Doriane Pin,14,1:59.249,0.535,0.127,2,10:48:34
+2024_2_Q1,MP Motorsport,8,Hamda Al Qubaisi,13,1:59.370,0.656,0.121,2,10:51:42
+2024_2_Q1,Campos Racing,30,Nerea Martí,14,1:59.403,0.689,0.033,2,10:55:45
+2024_2_Q1,PREMA Racing,64,Maya Weug,13,1:59.412,0.698,0.009,2,10:55:19
+2024_2_Q1,ART Grand Prix,22,Aurelia Nobels,13,1:59.500,0.786,0.088,2,10:54:13
+2024_2_Q1,Campos Racing,14,Chloe Chambers,14,1:59.600,0.886,0.1,2,10:53:52
+2024_2_Q1,Rodin Motorsport,17,Jessica Edgar,15,1:59.718,1.004,0.118,2,10:51:18
+2024_2_Q1,PREMA Racing,19,Tina Hausmann,13,1:59.746,1.032,0.028,2,10:53:22
+2024_2_Q1,Rodin Motorsport,3,Lola Lovinfosse,15,1:59.880,1.166,0.134,2,10:54:08
+2024_2_Q1,ART Grand Prix,57,Lia Block,14,1:59.899,1.185,0.019,2,10:48:00
+2024_2_Q1,Campos Racing,15,Carrie Schreiner,14,2:00.009,1.295,0.11,2,10:53:54
+2024_2_Q1,MP Motorsport,88,Amna Al Qubaisi,14,2:00.055,1.341,0.046,2,10:33:19
+2024_2_Q1,MP Motorsport,7,Emely de Heus,14,2:00.083,1.369,0.028,2,10:54:17
+2024_2_Q1,PREMA Racing,77,Courtney Crone,13,2:00.376,1.662,0.293,2,10:53:08
+2024_3_Q1,Rodin Motorsport,9,Abbi Pulling,14,1:41.396,0,0,1,18:56:42
+2024_3_Q1,Campos Racing,14,Chloe Chambers,12,1:41.455,0.059,0.059,1,18:55:55
+2024_3_Q1,Campos Racing,30,Nerea Martí,11,1:41.529,0.133,0.074,1,18:55:30
+2024_3_Q1,PREMA Racing,28,Doriane Pin,11,1:41.780,0.384,0.251,1,18:59:17
+2024_3_Q1,ART Grand Prix,16,Bianca Bustamante,12,1:41.921,0.525,0.141,1,18:53:51
+2024_3_Q1,PREMA Racing,19,Tina Hausmann,11,1:41.993,0.597,0.072,1,18:57:23
+2024_3_Q1,MP Motorsport,8,Hamda Al Qubaisi,12,1:42.123,0.727,0.13,1,18:57:47
+2024_3_Q1,ART Grand Prix,57,Lia Block,12,1:42.233,0.837,0.11,1,18:54:02
+2024_3_Q1,Rodin Motorsport,17,Jessica Edgar,13,1:42.234,0.838,0.001,1,18:55:09
+2024_3_Q1,Rodin Motorsport,3,Lola Lovinfosse,12,1:42.376,0.98,0.142,1,18:58:07
+2024_3_Q1,MP Motorsport,7,Emely de Heus,13,1:42.419,1.023,0.043,1,18:56:18
+2024_3_Q1,PREMA Racing,64,Maya Weug,11,1:42.445,1.049,0.026,1,18:57:44
+2024_3_Q1,MP Motorsport,88,Amna Al Qubaisi,13,1:42.495,1.099,0.05,1,18:56:09
+2024_3_Q1,Campos Racing,15,Carrie Schreiner,15,1:42.502,1.106,0.007,1,18:57:18
+2024_3_Q1,ART Grand Prix,22,Aurelia Nobels,12,1:42.755,1.359,0.253,1,18:55:59
+2024_3_Q1,Rodin Motorsport,9,Abbi Pulling,14,1:41.544,0,0,2,18:55:01
+2024_3_Q1,Campos Racing,14,Chloe Chambers,12,1:41.620,0.076,0.076,2,18:59:20
+2024_3_Q1,PREMA Racing,28,Doriane Pin,11,1:41.799,0.255,0.179,2,18:57:35
+2024_3_Q1,Campos Racing,30,Nerea Martí,11,1:41.922,0.378,0.123,2,18:57:12
+2024_3_Q1,MP Motorsport,8,Hamda Al Qubaisi,12,1:42.248,0.704,0.326,2,18:56:05
+2024_3_Q1,ART Grand Prix,57,Lia Block,12,1:42.264,0.72,0.016,2,18:55:44
+2024_3_Q1,PREMA Racing,19,Tina Hausmann,11,1:42.269,0.725,0.005,2,18:59:05
+2024_3_Q1,ART Grand Prix,16,Bianca Bustamante,12,1:42.315,0.771,0.046,2,18:55:33
+2024_3_Q1,Rodin Motorsport,17,Jessica Edgar,13,1:42.320,0.776,0.005,2,18:53:27
+2024_3_Q1,Rodin Motorsport,3,Lola Lovinfosse,12,1:42.378,0.834,0.058,2,18:56:25
+2024_3_Q1,MP Motorsport,7,Emely de Heus,13,1:42.526,0.982,0.148,2,18:54:36
+2024_3_Q1,Campos Racing,15,Carrie Schreiner,15,1:42.556,1.012,0.03,2,18:55:35
+2024_3_Q1,PREMA Racing,64,Maya Weug,11,1:42.561,1.017,0.005,2,18:59:27
+2024_3_Q1,ART Grand Prix,22,Aurelia Nobels,12,1:42.890,1.346,0.329,2,18:57:42
+2024_3_Q1,MP Motorsport,88,Amna Al Qubaisi,13,1:43.012,1.468,0.122,2,18:57:52
+2024_4_Q1,Rodin Motorsport,9,Abbi Pulling,12,1:46.746,0,0,1,10:26:58
+2024_4_Q1,PREMA Racing,28,Doriane Pin,14,1:46.866,0.12,0.12,1,10:49:39
+2024_4_Q1,Campos Racing,30,Nerea Martí,15,1:47.170,0.424,0.304,1,10:51:25
+2024_4_Q1,PREMA Racing,64,Maya Weug,13,1:47.213,0.467,0.043,1,10:51:28
+2024_4_Q1,ART Grand Prix,22,Aurelia Nobels,14,1:47.219,0.473,0.006,1,10:49:33
+2024_4_Q1,PREMA Racing,4,Nina Gademan,14,1:47.555,0.809,0.336,1,10:37:35
+2024_4_Q1,Campos Racing,14,Chloe Chambers,14,1:47.666,0.92,0.111,1,10:49:36
+2024_4_Q1,ART Grand Prix,57,Lia Block,14,1:47.685,0.939,0.019,1,10:28:08
+2024_4_Q1,MP Motorsport,8,Hamda Al Qubaisi,12,1:47.839,1.093,0.154,1,10:49:51
+2024_4_Q1,Rodin Motorsport,17,Jessica Edgar,13,1:47.868,1.122,0.029,1,10:48:09
+2024_4_Q1,Campos Racing,15,Carrie Schreiner,16,1:47.925,1.179,0.057,1,10:49:48
+2024_4_Q1,PREMA Racing,19,Tina Hausmann,13,1:47.948,1.202,0.023,1,10:49:45
+2024_4_Q1,Rodin Motorsport,3,Lola Lovinfosse,15,1:48.230,1.484,0.282,1,10:50:08
+2024_4_Q1,ART Grand Prix,16,Bianca Bustamante,11,1:49.222,2.476,0.992,1,10:28:19
+2024_4_Q1,MP Motorsport,7,Emely de Heus,13,1:49.242,2.496,0.02,1,10:28:55
+2024_4_Q1,MP Motorsport,88,Amna Al Qubaisi,13,1:49.352,2.606,0.11,1,10:51:47
+2024_4_Q1,PREMA Racing,28,Doriane Pin,14,1:46.986,0,0,2,10:51:26
+2024_4_Q1,Rodin Motorsport,9,Abbi Pulling,12,1:46.997,0.011,0.011,2,10:49:58
+2024_4_Q1,PREMA Racing,64,Maya Weug,13,1:47.392,0.406,0.395,2,10:49:41
+2024_4_Q1,ART Grand Prix,22,Aurelia Nobels,14,1:47.440,0.454,0.048,2,10:51:21
+2024_4_Q1,Campos Racing,30,Nerea Martí,15,1:47.552,0.566,0.112,2,10:49:38
+2024_4_Q1,PREMA Racing,4,Nina Gademan,14,1:47.599,0.613,0.047,2,10:48:14
+2024_4_Q1,ART Grand Prix,57,Lia Block,14,1:47.770,0.784,0.171,2,10:50:01
+2024_4_Q1,MP Motorsport,8,Hamda Al Qubaisi,12,1:47.883,0.897,0.113,2,10:48:03
+2024_4_Q1,Campos Racing,15,Carrie Schreiner,16,1:47.928,0.942,0.045,2,10:51:36
+2024_4_Q1,PREMA Racing,19,Tina Hausmann,13,1:47.976,0.99,0.048,2,10:51:33
+2024_4_Q1,Campos Racing,14,Chloe Chambers,14,1:48.162,1.176,0.186,2,10:51:24
+2024_4_Q1,Rodin Motorsport,3,Lola Lovinfosse,15,1:48.366,1.38,0.204,2,10:51:56
+2024_4_Q1,Rodin Motorsport,17,Jessica Edgar,13,1:48.595,1.609,0.229,2,10:26:41
+2024_4_Q1,MP Motorsport,7,Emely de Heus,13,1:49.282,2.296,0.687,2,10:51:45
+2024_4_Q1,ART Grand Prix,16,Bianca Bustamante,11,1:49.291,2.305,0.009,2,10:24:36
+2024_4_Q1,MP Motorsport,88,Amna Al Qubaisi,13,1:49.692,2.706,0.401,2,10:49:58
+2024_5_Q1,Rodin Motorsport,9,Abbi Pulling,12,2:03.631,0,0,1,19:24:08
+2024_5_Q1,PREMA Racing,64,Maya Weug,11,2:03.869,0.238,0.238,1,19:26:15
+2024_5_Q1,PREMA Racing,28,Doriane Pin,11,2:03.896,0.265,0.027,1,19:26:21
+2024_5_Q1,ART Grand Prix,57,Lia Block,13,2:04.198,0.567,0.302,1,19:30:57
+2024_5_Q1,MP Motorsport,8,Hamda Al Qubaisi,13,2:04.239,0.608,0.041,1,19:22:55
+2024_5_Q1,Campos Racing,16,Bianca Bustamante,13,2:04.250,0.619,0.011,1,19:29:13
+2024_5_Q1,Campos Racing,30,Nerea Martí,13,2:04.258,0.627,0.008,1,19:26:45
+2024_5_Q1,PREMA Racing,5,Ella Lloyd,12,2:04.309,0.678,0.051,1,19:25:58
+2024_5_Q1,ART Grand Prix,16,Bianca Bustamante,13,2:04.432,0.801,0.123,1,19:31:15
+2024_5_Q1,Campos Racing,15,Carrie Schreiner,13,2:04.533,0.902,0.101,1,19:22:58
+2024_5_Q1,PREMA Racing,19,Tina Hausmann,12,2:04.918,1.287,0.385,1,19:26:09
+2024_5_Q1,Rodin Motorsport,3,Lola Lovinfosse,13,2:04.952,1.321,0.034,1,19:25:10
+2024_5_Q1,Rodin Motorsport,17,Jessica Edgar,12,2:04.956,1.325,0.004,1,19:30:14
+2024_5_Q1,MP Motorsport,7,Emely de Heus,13,2:04.978,1.347,0.022,1,19:25:20
+2024_5_Q1,ART Grand Prix,22,Aurelia Nobels,13,2:05.000,1.369,0.022,1,19:24:02
+2024_5_Q1,MP Motorsport,88,Amna Al Qubaisi,13,2:05.108,1.477,0.108,1,19:27:19
+2024_5_Q1,Rodin Motorsport,9,Abbi Pulling,12,2:03.747,0,0,2,19:30:26
+2024_5_Q1,PREMA Racing,28,Doriane Pin,11,2:03.905,0.158,0.158,2,19:10:29
+2024_5_Q1,PREMA Racing,64,Maya Weug,11,2:04.008,0.261,0.103,2,19:30:33
+2024_5_Q1,ART Grand Prix,57,Lia Block,13,2:04.305,0.558,0.297,2,19:28:53
+2024_5_Q1,Campos Racing,30,Nerea Martí,13,2:04.435,0.688,0.13,2,19:24:41
+2024_5_Q1,MP Motorsport,8,Hamda Al Qubaisi,13,2:04.462,0.715,0.027,2,19:24:59
+2024_5_Q1,Campos Racing,15,Carrie Schreiner,13,2:04.604,0.857,0.142,2,19:31:24
+2024_5_Q1,PREMA Racing,5,Ella Lloyd,12,2:04.608,0.861,0.004,2,19:30:10
+2024_5_Q1,Campos Racing,14,Chloe Chambers,13,2:04.726,0.979,0.118,2,19:20:40
+2024_5_Q1,ART Grand Prix,16,Bianca Bustamante,13,2:04.788,1.041,0.062,2,19:22:50
+2024_5_Q1,MP Motorsport,7,Emely de Heus,13,2:04.979,1.232,0.191,2,19:31:35
+2024_5_Q1,PREMA Racing,19,Tina Hausmann,12,2:04.996,1.249,0.017,2,19:30:19
+2024_5_Q1,Rodin Motorsport,17,Jessica Edgar,12,2:05.171,1.424,0.175,2,19:28:10
+2024_5_Q1,ART Grand Prix,22,Aurelia Nobels,13,2:05.198,1.451,0.027,2,19:11:29
+2024_5_Q1,Rodin Motorsport,3,Lola Lovinfosse,13,2:05.292,1.545,0.094,2,19:11:20
+2024_5_Q1,MP Motorsport,88,Amna Al Qubaisi,13,2:05.314,1.567,0.022,2,19:11:02
+2024_6_Q1,PREMA Racing,28,Doriane Pin,11,1:55.267,0,0,1,15:56:44
+2024_6_Q1,PREMA Racing,64,Maya Weug,11,1:55.473,0.206,0.206,1,15:56:31
+2024_6_Q1,Rodin Motorsport,9,Abbi Pulling,10,1:55.537,0.27,0.064,1,15:56:51
+2024_6_Q1,ART Grand Prix,57,Lia Block,10,1:55.875,0.608,0.338,1,15:56:49
+2024_6_Q1,MP Motorsport,8,Hamda Al Qubaisi,10,1:55.955,0.688,0.08,1,15:56:54
+2024_6_Q1,PREMA Racing,6,Alisha Palmowski,11,1:56.000,0.733,0.045,1,15:46:38
+2024_6_Q1,Campos Racing,30,Nerea Martí,10,1:56.048,0.781,0.048,1,15:52:19
+2024_6_Q1,ART Grand Prix,16,Bianca Bustamante,11,1:56.351,1.084,0.303,1,15:56:47
+2024_6_Q1,ART Grand Prix,22,Aurelia Nobels,10,1:56.486,1.219,0.135,1,15:47:09
+2024_6_Q1,Rodin Motorsport,17,Jessica Edgar,10,1:56.500,1.233,0.014,1,15:54:38
+2024_6_Q1,Campos Racing,15,Carrie Schreiner,11,1:56.621,1.354,0.121,1,15:52:58
+2024_6_Q1,Campos Racing,14,Chloe Chambers,9,1:56.624,1.357,0.003,1,15:53:17
+2024_6_Q1,MP Motorsport,7,Emely de Heus,10,1:56.705,1.438,0.081,1,15:56:42
+2024_6_Q1,MP Motorsport,88,Amna Al Qubaisi,10,1:56.772,1.505,0.067,1,15:58:52
+2024_6_Q1,PREMA Racing,19,Tina Hausmann,11,1:56.873,1.606,0.101,1,15:54:14
+2024_6_Q1,Rodin Motorsport,3,Lola Lovinfosse,10,1:57.002,1.735,0.129,1,15:56:27
+2024_6_Q1,PREMA Racing,28,Doriane Pin,11,1:55.309,0,0,2,15:50:39
+2024_6_Q1,PREMA Racing,64,Maya Weug,11,1:55.501,0.192,0.192,2,15:52:27
+2024_6_Q1,Rodin Motorsport,9,Abbi Pulling,10,1:55.982,0.673,0.481,2,15:52:57
+2024_6_Q1,PREMA Racing,6,Alisha Palmowski,11,1:56.243,0.934,0.261,2,15:50:42
+2024_6_Q1,MP Motorsport,8,Hamda Al Qubaisi,10,1:56.260,0.951,0.017,2,15:58:50
+2024_6_Q1,Campos Racing,30,Nerea Martí,10,1:56.343,1.034,0.083,2,15:50:23
+2024_6_Q1,ART Grand Prix,16,Bianca Bustamante,11,1:56.368,1.059,0.025,2,15:50:50
+2024_6_Q1,ART Grand Prix,57,Lia Block,10,1:56.371,1.062,0.003,2,15:48:50
+2024_6_Q1,Campos Racing,15,Carrie Schreiner,11,1:56.765,1.456,0.394,2,15:48:55
+2024_6_Q1,ART Grand Prix,22,Aurelia Nobels,10,1:56.774,1.465,0.009,2,15:55:18
+2024_6_Q1,MP Motorsport,88,Amna Al Qubaisi,10,1:56.855,1.546,0.081,2,15:52:50
+2024_6_Q1,PREMA Racing,19,Tina Hausmann,11,1:56.890,1.581,0.035,2,15:50:20
+2024_6_Q1,Rodin Motorsport,17,Jessica Edgar,10,1:56.891,1.582,0.001,2,15:56:34
+2024_6_Q1,MP Motorsport,7,Emely de Heus,10,1:56.972,1.663,0.081,2,15:54:45
+2024_6_Q1,Rodin Motorsport,3,Lola Lovinfosse,10,1:57.362,2.053,0.39,2,15:58:24
+2024_6_Q1,Campos Racing,14,Chloe Chambers,9,1:57.685,2.376,0.323,2,15:57:20
+2024_7_Q1,Rodin Motorsport,9,Abbi Pulling,14,1:56.081,0,0,1,19:06:18
+2024_7_Q1,Campos Racing,14,Chloe Chambers,13,1:56.201,0.12,0.12,1,19:04:37
+2024_7_Q1,MP Motorsport,8,Hamda Al Qubaisi,12,1:56.229,0.148,0.028,1,19:02:39
+2024_7_Q1,ART Grand Prix,16,Bianca Bustamante,14,1:56.389,0.308,0.16,1,19:04:04
+2024_7_Q1,PREMA Racing,28,Doriane Pin,13,1:56.484,0.403,0.095,1,19:06:43
+2024_7_Q1,MP Motorsport,7,Emely de Heus,13,1:56.679,0.598,0.195,1,19:04:45
+2024_7_Q1,PREMA Racing,64,Maya Weug,13,1:56.720,0.639,0.041,1,19:02:44
+2024_7_Q1,Campos Racing,30,Nerea Martí,13,1:56.754,0.673,0.034,1,19:02:30
+2024_7_Q1,Campos Racing,15,Carrie Schreiner,13,1:56.854,0.773,0.1,1,19:02:33
+2024_7_Q1,ART Grand Prix,57,Lia Block,14,1:56.856,0.775,0.002,1,19:02:05
+2024_7_Q1,PREMA Racing,19,Tina Hausmann,13,1:56.869,0.788,0.013,1,19:05:39
+2024_7_Q1,Rodin Motorsport,3,Lola Lovinfosse,13,1:57.153,1.072,0.284,1,19:06:48
+2024_7_Q1,MP Motorsport,88,Amna Al Qubaisi,12,1:57.261,1.18,0.108,1,19:03:36
+2024_7_Q1,ART Grand Prix,22,Aurelia Nobels,14,1:57.327,1.246,0.066,1,19:03:59
+2024_7_Q1,Rodin Motorsport,17,Jessica Edgar,13,1:57.331,1.25,0.004,1,18:49:03
+2024_7_Q1,PREMA Racing,54,Logan Hannah,14,1:58.033,1.952,0.702,1,19:06:51
+2024_7_Q1,Rodin Motorsport,9,Abbi Pulling,14,1:56.120,0,0,2,19:04:22
+2024_7_Q1,Campos Racing,14,Chloe Chambers,13,1:56.255,0.135,0.135,2,19:02:41
+2024_7_Q1,MP Motorsport,8,Hamda Al Qubaisi,12,1:56.403,0.283,0.148,2,19:04:35
+2024_7_Q1,ART Grand Prix,16,Bianca Bustamante,14,1:56.428,0.308,0.025,2,18:56:04
+2024_7_Q1,PREMA Racing,28,Doriane Pin,13,1:56.527,0.407,0.099,2,19:04:47
+2024_7_Q1,PREMA Racing,64,Maya Weug,13,1:56.767,0.647,0.24,2,19:06:38
+2024_7_Q1,Campos Racing,30,Nerea Martí,13,1:56.785,0.665,0.018,2,18:49:58
+2024_7_Q1,ART Grand Prix,57,Lia Block,14,1:56.867,0.747,0.082,2,19:05:58
+2024_7_Q1,MP Motorsport,7,Emely de Heus,13,1:56.868,0.748,0.001,2,18:47:16
+2024_7_Q1,Campos Racing,15,Carrie Schreiner,13,1:56.878,0.758,0.01,2,19:00:36
+2024_7_Q1,PREMA Racing,19,Tina Hausmann,13,1:56.900,0.78,0.022,2,19:03:42
+2024_7_Q1,Rodin Motorsport,3,Lola Lovinfosse,13,1:57.271,1.151,0.371,2,19:04:51
+2024_7_Q1,MP Motorsport,88,Amna Al Qubaisi,12,1:57.339,1.219,0.068,2,19:05:34
+2024_7_Q1,ART Grand Prix,22,Aurelia Nobels,14,1:57.367,1.247,0.028,2,18:57:55
+2024_7_Q1,Rodin Motorsport,17,Jessica Edgar,13,1:57.374,1.254,0.007,2,19:00:39
+2024_7_Q1,PREMA Racing,54,Logan Hannah,14,1:58.120,2,0.746,2,19:02:50
+2024_7_Q1,Rodin Motorsport,9,Abbi Pulling,14,1:56.267,0,0,3,19:02:26
+2024_7_Q1,Campos Racing,14,Chloe Chambers,13,1:56.413,0.146,0.146,3,18:47:52
+2024_7_Q1,PREMA Racing,28,Doriane Pin,13,1:56.532,0.265,0.119,3,19:02:50
+2024_7_Q1,MP Motorsport,8,Hamda Al Qubaisi,12,1:56.547,0.28,0.015,3,19:06:32
+2024_7_Q1,ART Grand Prix,16,Bianca Bustamante,14,1:56.694,0.427,0.147,3,19:06:01
+2024_7_Q1,PREMA Racing,64,Maya Weug,13,1:56.828,0.561,0.134,3,18:56:32
+2024_7_Q1,Campos Racing,30,Nerea Martí,13,1:56.828,0.561,0,3,19:06:24
+2024_7_Q1,ART Grand Prix,57,Lia Block,14,1:56.916,0.649,0.088,3,19:04:01
+2024_7_Q1,PREMA Racing,19,Tina Hausmann,13,1:56.917,0.65,0.001,3,18:57:35
+2024_7_Q1,MP Motorsport,7,Emely de Heus,13,1:56.965,0.698,0.048,3,18:49:13
+2024_7_Q1,Campos Racing,15,Carrie Schreiner,13,1:57.229,0.962,0.264,3,19:06:27
+2024_7_Q1,Rodin Motorsport,17,Jessica Edgar,13,1:57.381,1.114,0.152,3,18:45:08
+2024_7_Q1,ART Grand Prix,22,Aurelia Nobels,14,1:57.501,1.234,0.12,3,18:55:58
+2024_7_Q1,MP Motorsport,88,Amna Al Qubaisi,12,1:57.510,1.243,0.009,3,18:45:05
+2024_7_Q1,Rodin Motorsport,3,Lola Lovinfosse,13,1:57.579,1.312,0.069,3,18:48:51
+2024_7_Q1,PREMA Racing,54,Logan Hannah,14,1:58.729,2.462,1.15,3,18:50:13
+2023_1_Q1,PREMA Racing,15,Marta García,9,1:43.073,0.11,0.11,1,5
+2023_1_Q1,PREMA Racing,16,Bianca Bustamante,9,1:43.350,0.387,0.277,1,7
+2023_1_Q1,Campos Racing,1,Nerea Martí,9,1:43.547,0.584,0.197,1,7
+2023_1_Q1,ART Grand Prix,8,Carrie Schreiner,8,1:43.950,0.987,0.17,1,6
+2023_1_Q1,MP Motorsport,5,Emely de Heus,8,1:43.988,1.025,0.038,1,7
+2023_1_Q1,ART Grand Prix,7,Léna Bühler,9,1:44.014,1.051,0.026,1,6
+2023_1_Q1,Campos Racing,2,Lola Lovinfosse,8,1:44.772,1.809,0.734,1,6
+2023_1_Q1,MP Motorsport,6,Amna Al Qubaisi,8,1:44.818,1.855,0.046,1,8
+2023_1_Q1,ART Grand Prix,9,Chloe Grant,9,1:44.916,1.953,0.098,1,7
+2023_1_Q1,PREMA Racing,15,Marta García,7,1:45.966,3.003,1.05,1,4
+2023_1_Q1,Rodin Carlin,12,Megan Gilkes,9,1:44.038,1.075,0.024,1,4
+2023_1_Q1,Rodin Carlin,11,Jessica Edgar,9,1:43.780,0.817,0.233,1,8
+2023_1_Q1,Campos Racing,3,Maite Cáceres,8,1:52.610,9.647,0.399,1,7
+2023_1_Q1,MP Motorsport,4,Hamda Al Qubaisi,4,1:52.211,9.248,6.245,1,2
+2023_1_Q2,PREMA Racing,15,Marta García,9,1:43.796,0.092,0.092,1,4
+2023_1_Q2,PREMA Racing,16,Bianca Bustamante,8,1:44.663,0.959,0.346,1,3
+2023_1_Q2,Campos Racing,1,Nerea Martí,7,1:44.845,1.141,0.182,1,7
+2023_1_Q2,ART Grand Prix,7,Léna Bühler,7,1:45.145,1.441,0.166,1,2
+2023_1_Q2,MP Motorsport,6,Amna Al Qubaisi,7,1:45.322,1.618,0.17,1,3
+2023_1_Q2,MP Motorsport,5,Emely de Heus,7,1:45.405,1.701,0.083,1,6
+2023_1_Q2,MP Motorsport,4,Hamda Al Qubaisi,7,1:45.520,1.816,0.115,1,7
+2023_1_Q2,ART Grand Prix,8,Carrie Schreiner,7,1:45.741,2.037,0.221,1,3
+2023_1_Q2,ART Grand Prix,9,Chloe Grant,7,1:46.215,2.511,0.474,1,3
+2023_1_Q2,Campos Racing,2,Lola Lovinfosse,7,1:47.121,3.417,0.906,1,7
+2023_1_Q2,Campos Racing,3,Maite Cáceres,6,1:49.744,6.04,2.623,1,3
+2023_1_Q2,Rodin Carlin,11,Jessica Edgar,8,1:44.317,0.613,0.521,1,4
+2023_1_Q2,Rodin Carlin,12,Megan Gilkes,3,1:44.979,1.275,0.134,1,3
+2023_2_Q1,Campos Racing,1,Nerea Martí,9,1:35.220,0,0,1,9
+2023_2_Q1,MP Motorsport,4,Hamda Al Qubaisi,9,1:35.336,0.116,0.116,1,8
+2023_2_Q1,ART Grand Prix,9,Chloe Grant,8,1:35.435,0.215,0.099,1,8
+2023_2_Q1,MP Motorsport,6,Amna Al Qubaisi,9,1:35.819,0.599,0.364,1,5
+2023_2_Q1,Rodin Carlin,11,Jessica Edgar,9,1:35.942,0.722,0.123,1,5
+2023_2_Q1,ART Grand Prix,7,Léna Bühler,7,1:36.168,0.948,0.226,1,4
+2023_2_Q1,PREMA Racing,14,Chloe Chong,10,1:36.183,0.963,0.015,1,4
+2023_2_Q1,PREMA Racing,16,Bianca Bustamante,8,1:36.636,1.416,0.453,1,4
+2023_2_Q1,Campos Racing,3,Maite Cáceres,8,1:36.754,1.534,0.118,1,6
+2023_2_Q1,Rodin Carlin,12,Megan Gilkes,9,1:36.880,1.66,0.126,1,3
+2023_2_Q1,MP Motorsport,5,Emely de Heus,8,1:40.418,5.198,3.538,1,2
+2023_2_Q2,PREMA Racing,15,Marta García,8,1:34.683,0,0,1,4
+2023_2_Q2,Rodin Carlin,10,Abbi Pulling,8,1:34.912,0.229,0.229,1,4
+2023_2_Q2,Campos Racing,1,Nerea Martí,7,1:35.020,0.337,0.108,1,4
+2023_2_Q2,Rodin Carlin,11,Jessica Edgar,9,1:35.080,0.397,0.06,1,4
+2023_2_Q2,ART Grand Prix,7,Léna Bühler,8,1:34.234,0.551,0.154,1,7
+2023_2_Q2,ART Grand Prix,9,Chloe Grant,9,1:35.441,0.758,0.207,1,4
+2023_2_Q2,MP Motorsport,6,Amna Al Qubaisi,9,1:35.456,0.773,0.015,1,5
+2023_2_Q2,Campos Racing,3,Maite Cáceres,9,1:35.579,0.896,0.123,1,6
+2023_2_Q2,Campos Racing,2,Lola Lovinfosse,6,1:35.660,0.977,0.081,1,3
+2023_2_Q2,PREMA Racing,14,Chloe Chong,8,1:35.979,1.296,0.319,1,4
+2023_2_Q2,Rodin Carlin,12,Megan Gilkes,9,1:36.288,1.605,0.309,1,3
+2023_3_Q1,MP Motorsport,5,Emely de Heus,7,1:41.344,0,0,1,5
+2023_3_Q1,ART Grand Prix,7,Léna Bühler,6,1:41.379,0.035,0.035,1,4
+2023_3_Q1,Rodin Carlin,10,Abbi Pulling,7,1:41.449,0.105,0.07,1,5
+2023_3_Q1,MP Motorsport,4,Hamda Al Qubaisi,7,1:41.486,0.142,0.037,1,5
+2023_3_Q1,PREMA Racing,15,Marta García,7,1:41.562,0.218,0.076,1,5
+2023_3_Q1,PREMA Racing,16,Bianca Bustamante,7,1:41.605,0.261,0.043,1,6
+2023_3_Q1,MP Motorsport,6,Amna Al Qubaisi,7,1:41.657,0.313,0.052,1,5
+2023_3_Q1,Campos Racing,1,Nerea Martí,7,1:41.718,0.374,0.061,1,6
+2023_3_Q1,ART Grand Prix,8,Carrie Schreiner,7,1:42.199,0.855,0.481,1,4
+2023_3_Q1,ART Grand Prix,9,Chloe Grant,7,1:42.333,0.989,0.134,1,5
+2023_3_Q1,Rodin Carlin,12,Megan Gilkes,8,1:42.460,1.116,0.127,1,6
+2023_3_Q1,PREMA Racing,14,Chloe Chong,7,1:42.473,1.129,0.013,1,5
+2023_3_Q1,Rodin Carlin,11,Jessica Edgar,7,1:42.684,1.34,0.211,1,5
+2023_3_Q1,Campos Racing,3,Maite Cáceres,7,1:42.936,1.592,0.252,1,6
+2023_3_Q2,ART Grand Prix,7,Léna Bühler,6,1:40.870,0,0,1,4
+2023_3_Q2,MP Motorsport,4,Hamda Al Qubaisi,7,1:40.963,0.093,0.093,1,4
+2023_3_Q2,PREMA Racing,15,Marta García,7,1:41.027,0.157,0.064,1,4
+2023_3_Q2,Rodin Carlin,10,Abbi Pulling,7,1:41.041,0.171,0.014,1,4
+2023_3_Q2,MP Motorsport,6,Amna Al Qubaisi,7,1:41.195,0.325,0.154,1,4
+2023_3_Q2,MP Motorsport,5,Emely de Heus,7,1:41.206,0.336,0.011,1,5
+2023_3_Q2,Rodin Carlin,12,Megan Gilkes,7,1:41.422,0.552,0.216,1,5
+2023_3_Q2,Campos Racing,1,Nerea Martí,7,1:41.480,0.61,0.058,1,4
+2023_3_Q2,PREMA Racing,16,Bianca Bustamante,7,1:41.503,0.633,0.023,1,7
+2023_3_Q2,Campos Racing,2,Lola Lovinfosse,7,1:41.505,0.635,0.002,1,3
+2023_3_Q2,ART Grand Prix,8,Carrie Schreiner,8,1:41.637,0.767,0.132,1,4
+2023_3_Q2,ART Grand Prix,9,Chloe Grant,7,1:41.682,0.812,0.045,1,6
+2023_3_Q2,PREMA Racing,14,Chloe Chong,7,1:41.991,1.121,0.309,1,5
+2023_3_Q2,Rodin Carlin,11,Jessica Edgar,8,1:42.232,1.362,0.241,1,6
+2023_3_Q2,Campos Racing,3,Maite Cáceres,8,1:38.782,2.21,0.183,1,7
+2023_4_Q1,MP Motorsport,4,Hamda Al Qubaisi,9,1:36.572,0,0,1,7
+2023_4_Q1,ART Grand Prix,7,Léna Bühler,8,1:36.670,0.098,0.098,1,8
+2023_4_Q1,Campos Racing,1,Nerea Martí,8,1:36.829,0.257,0.159,1,8
+2023_4_Q1,PREMA Racing,15,Marta García,8,1:36.893,0.321,0.064,1,8
+2023_4_Q1,MP Motorsport,5,Emely de Heus,7,1:37.001,0.429,0.108,1,7
+2023_4_Q1,Rodin Carlin,11,Jessica Edgar,7,1:37.284,0.712,0.283,1,7
+2023_4_Q1,ART Grand Prix,8,Carrie Schreiner,8,1:37.383,0.811,0.099,1,8
+2023_4_Q1,MP Motorsport,6,Amna Al Qubaisi,8,1:37.545,0.973,0.162,1,8
+2023_4_Q1,PREMA Racing,16,Bianca Bustamante,8,1:37.643,1.071,0.098,1,7
+2023_4_Q1,Rodin Carlin,12,Megan Gilkes,7,1:37.705,1.133,0.062,1,7
+2023_4_Q1,Campos Racing,2,Lola Lovinfosse,8,1:37.863,1.291,0.158,1,8
+2023_4_Q1,Rodin Carlin,10,Abbi Pulling,7,1:38.043,1.471,0.18,1,6
+2023_4_Q1,PREMA Racing,14,Chloe Chong,8,1:38.221,1.649,0.178,1,7
+2023_4_Q1,ART Grand Prix,9,Chloe Grant,4,1:38.599,2.027,0.378,1,3
+2023_4_Q1,Campos Racing,3,Maite Cáceres,8,1:38.782,2.21,0.183,1,7
+2023_4_Q2,MP Motorsport,4,Hamda Al Qubaisi,6,1:35.926,0,0,1,5
+2023_4_Q2,ART Grand Prix,7,Léna Bühler,6,1:35.962,0.036,0.036,1,4
+2023_4_Q2,MP Motorsport,5,Emely de Heus,6,1:36.420,0.494,0.458,1,4
+2023_4_Q2,PREMA Racing,15,Marta García,6,1:36.428,0.502,0.008,1,5
+2023_4_Q2,Rodin Carlin,11,Jessica Edgar,6,1:36.699,0.773,0.271,1,4
+2023_4_Q2,Campos Racing,1,Nerea Martí,6,1:36.851,0.925,0.152,1,5
+2023_4_Q2,ART Grand Prix,9,Chloe Grant,6,1:37.155,1.229,0.304,1,5
+2023_4_Q2,PREMA Racing,16,Bianca Bustamante,6,1:37.269,1.343,0.114,1,4
+2023_4_Q2,Rodin Carlin,12,Megan Gilkes,6,1:37.386,1.46,0.117,1,4
+2023_4_Q2,Campos Racing,2,Lola Lovinfosse,6,1:37.418,1.492,0.032,1,5
+2023_4_Q2,Rodin Carlin,10,Abbi Pulling,5,1:37.450,1.524,0.032,1,3
+2023_4_Q2,ART Grand Prix,8,Carrie Schreiner,5,1:37.619,1.693,0.169,1,3
+2023_4_Q2,PREMA Racing,14,Chloe Chong,6,1:37.914,1.988,0.295,1,4
+2023_4_Q2,MP Motorsport,6,Amna Al Qubaisi,6,1:38.219,2.293,0.305,1,5
+2023_4_Q2,Campos Racing,3,Maite Cáceres,8,1:38.298,2.372,0.079,1,5
+2023_5_Q1,PREMA Racing,15,Marta García,6,1:54.151,0,0,1,
+2023_5_Q1,MP Motorsport,4,Hamda Al Qubaisi,6,1:54.515,0.364,0.364,1,
+2023_5_Q1,Rodin Carlin,10,Abbi Pulling,7,1:54.530,0.379,0.015,1,
+2023_5_Q1,ART Grand Prix,7,Léna Bühler,6,1:54.660,0.509,0.13,1,
+2023_5_Q1,ART Grand Prix,8,Carrie Schreiner,6,1:54.868,0.717,0.208,1,
+2023_5_Q1,Rodin Carlin,12,Megan Gilkes,7,1:54.931,0.78,0.063,1,
+2023_5_Q1,Campos Racing,1,Nerea Martí,6,1:55.012,0.861,0.081,1,
+2023_5_Q1,MP Motorsport,6,Amna Al Qubaisi,6,1:55.050,0.899,0.038,1,
+2023_5_Q1,PREMA Racing,16,Bianca Bustamante,6,1:55.344,1.193,0.294,1,
+2023_5_Q1,ART Grand Prix,9,Chloe Grant,6,1:55.691,1.54,0.347,1,
+2023_5_Q1,Rodin Carlin,11,Jessica Edgar,6,1:55.791,1.64,0.1,1,
+2023_5_Q1,MP Motorsport,5,Emely de Heus,6,1:56.053,1.902,0.262,1,
+2023_5_Q1,PREMA Racing,14,Chloe Chong,6,1:56.236,2.085,0.183,1,
+2023_5_Q1,Campos Racing,2,Lola Lovinfosse,6,1:56.909,2.758,0.673,1,
+2023_5_Q1,Campos Racing,3,Maite Cáceres,6,1:59.115,4.964,2.206,1,
+2023_5_Q2,Rodin Carlin,10,Abbi Pulling,7,1:52.926,0,0,1,6
+2023_5_Q2,PREMA Racing,16,Bianca Bustamante,7,1:53.094,0.168,0.168,1,4
+2023_5_Q2,MP Motorsport,4,Hamda Al Qubaisi,7,1:53.175,0.249,0.081,1,7
+2023_5_Q2,PREMA Racing,15,Marta García,6,1:53.430,0.504,0.255,1,4
+2023_5_Q2,Rodin Carlin,12,Megan Gilkes,7,1:53.469,0.543,0.039,1,7
+2023_5_Q2,MP Motorsport,6,Amna Al Qubaisi,7,1:53.646,0.72,0.177,1,7
+2023_5_Q2,Campos Racing,1,Nerea Martí,7,1:53.665,0.739,0.019,1,6
+2023_5_Q2,ART Grand Prix,7,Léna Bühler,7,1:53.730,0.804,0.065,1,7
+2023_5_Q2,Rodin Carlin,11,Jessica Edgar,7,1:53.740,0.814,0.01,1,6
+2023_5_Q2,ART Grand Prix,8,Carrie Schreiner,6,1:53.894,0.968,0.154,1,5
+2023_5_Q2,MP Motorsport,5,Emely de Heus,6,1:53.904,0.978,0.01,1,6
+2023_5_Q2,PREMA Racing,14,Chloe Chong,7,1:54.278,1.452,0.474,1,7
+2023_5_Q2,Campos Racing,2,Lola Lovinfosse,7,1:54.643,1.717,0.265,1,5
+2023_5_Q2,ART Grand Prix,9,Chloe Grant,6,1:54.760,1.834,0.117,1,6
+2023_5_Q2,Campos Racing,3,Maite Cáceres,7,1:55.700,2.774,0.94,1,6
+2023_6_Q1,Rodin Carlin,10,Abbi Pulling,9,1:27.249,0,0,1,
+2023_6_Q1,Campos Racing,1,Nerea Martí,7,1:27.281,0.032,0.032,1,
+2023_6_Q1,Campos Racing,2,Lola Lovinfosse,8,1:27.306,0.057,0.025,1,
+2023_6_Q1,ART Grand Prix,7,Léna Bühler,8,1:27.321,0.072,0.015,1,
+2023_6_Q1,MP Motorsport,4,Hamda Al Qubaisi,10,1:27.412,0.163,0.091,1,
+2023_6_Q1,PREMA Racing,15,Marta García,10,1:27.413,0.164,0.001,1,
+2023_6_Q1,ART Grand Prix,8,Carrie Schreiner,9,1:27.435,0.186,0.022,1,
+2023_6_Q1,MP Motorsport,6,Amna Al Qubaisi,9,1:27.514,0.265,0.079,1,
+2023_6_Q1,Rodin Carlin,11,Jessica Edgar,10,1:27.536,0.287,0.022,1,
+2023_6_Q1,Campos Racing,3,Maite Cáceres,8,1:27.543,0.294,0.007,1,
+2023_6_Q1,ART Grand Prix,9,Chloe Grant,9,1:27.614,0.365,0.071,1,
+2023_6_Q1,PREMA Racing,14,Chloe Chong,10,1:27.635,0.386,0.021,1,
+2023_6_Q1,PREMA Racing,16,Bianca Bustamante,10,1:27.794,0.545,0.159,1,
+2023_6_Q1,MP Motorsport,5,Emely de Heus,10,1:27.834,0.585,0.04,1,
+2023_6_Q1,Rodin Carlin,12,Megan Gilkes,9,1:27.934,0.685,0.1,1,
+2023_6_Q2,ART Grand Prix,7,Léna Bühler,8,1:26.785,0,0,1,
+2023_6_Q2,Rodin Carlin,10,Abbi Pulling,10,1:26.860,0.075,0.075,1,
+2023_6_Q2,Campos Racing,2,Lola Lovinfosse,8,1:27.057,0.272,0.197,1,
+2023_6_Q2,PREMA Racing,15,Marta García,10,1:27.079,0.294,0.022,1,
+2023_6_Q2,Campos Racing,1,Nerea Martí,9,1:27.137,0.352,0.058,1,
+2023_6_Q2,MP Motorsport,4,Hamda Al Qubaisi,10,1:27.142,0.357,0.005,1,
+2023_6_Q2,ART Grand Prix,8,Carrie Schreiner,9,1:27.177,0.392,35,1,
+2023_6_Q2,Rodin Carlin,11,Jessica Edgar,9,1:27.192,0.407,0.015,1,
+2023_6_Q2,Rodin Carlin,12,Megan Gilkes,9,1:27.283,0.498,0.091,1,
+2023_6_Q2,PREMA Racing,16,Bianca Bustamante,10,1:27.322,0.537,0.039,1,
+2023_6_Q2,PREMA Racing,14,Chloe Chong,10,1:27.322,0.537,0,1,
+2023_6_Q2,MP Motorsport,6,Amna Al Qubaisi,10,1:27.486,0.701,0.164,1,
+2023_6_Q2,Campos Racing,3,Maite Cáceres,9,1:27.510,0.725,0.024,1,
+2023_6_Q2,ART Grand Prix,9,Chloe Grant,9,1:27.619,0.834,0.109,1,
+2023_6_Q2,MP Motorsport,5,Emely de Heus,10,1:27.687,0.902,0.068,1,
+2023_7_Q1,PREMA Racing,15,Marta García,6,2:08.214,0,0,1,17:48:37
+2023_7_Q1,Rodin Carlin,10,Abbi Pulling,7,2:08.534,0.32,0.32,1,17:46:44
+2023_7_Q1,Campos Racing,1,Nerea Martí,7,2:08.696,0.482,0.162,1,17:50:21
+2023_7_Q1,ART Grand Prix,7,Léna Bühler,7,2:08.719,0.505,0.023,1,17:46:51
+2023_7_Q1,Rodin Carlin,11,Jessica Edgar,7,2:08.759,0.545,0.04,1,17:48:57
+2023_7_Q1,PREMA Racing,16,Bianca Bustamante,7,2:08.812,0.598,0.053,1,17:44:22
+2023_7_Q1,PREMA Racing,14,Chloe Chong,7,2:08.895,0.681,0.083,1,17:51:21
+2023_7_Q1,MP Motorsport,4,Hamda Al Qubaisi,7,2:09.170,0.956,0.275,1,17:50:36
+2023_7_Q1,ART Grand Prix,9,Chloe Grant,7,2:09.439,1.225,0.269,1,17:51:53
+2023_7_Q1,Campos Racing,2,Lola Lovinfosse,7,2:09.440,1.226,0.001,1,17:50:25
+2023_7_Q1,MP Motorsport,5,Emely de Heus,7,2:09.453,1.239,0.013,1,17:50:41
+2023_7_Q1,MP Motorsport,6,Amna Al Qubaisi,7,2:09.534,1.32,0.081,1,17:46:18
+2023_7_Q1,Rodin Carlin,12,Megan Gilkes,7,2:09.660,1.446,0.126,1,17:50:34
+2023_7_Q1,ART Grand Prix,8,Carrie Schreiner,7,2:10.258,2.044,0.598,1,17:52:02
+2023_7_Q1,Campos Racing,3,Maite Cáceres,7,2:10.336,2.122,0.078,1,17:46:08
+2023_7_Q2,Rodin Carlin,11,Jessica Edgar,7,2:07.962,0,0,1,18:16:20
+2023_7_Q2,PREMA Racing,15,Marta García,7,2:08.018,0.056,0.056,1,18:13:48
+2023_7_Q2,Campos Racing,1,Nerea Martí,7,2:08.053,0.091,0.035,1,18:12:52
+2023_7_Q2,ART Grand Prix,7,Léna Bühler,7,2:08.255,0.293,0.202,1,18:15:46
+2023_7_Q2,Rodin Carlin,10,Abbi Pulling,7,2:08.358,0.396,0.103,1,18:13:35
+2023_7_Q2,MP Motorsport,4,Hamda Al Qubaisi,6,2:08.382,0.42,0.024,1,18:13:29
+2023_7_Q2,PREMA Racing,14,Chloe Chong,7,2:08.447,0.485,0.065,1,18:16:33
+2023_7_Q2,MP Motorsport,5,Emely de Heus,7,2:08.649,0.687,0.202,1,18:13:30
+2023_7_Q2,PREMA Racing,16,Bianca Bustamante,7,2:08.712,0.75,0.063,1,18:09:33
+2023_7_Q2,ART Grand Prix,9,Chloe Grant,7,2:08.796,0.834,0.084,1,18:13:42
+2023_7_Q2,Campos Racing,2,Lola Lovinfosse,7,2:08.832,0.87,0.036,1,18:12:55
+2023_7_Q2,MP Motorsport,6,Amna Al Qubaisi,6,2:09.179,1.217,0.347,1,18:11:23
+2023_7_Q2,Campos Racing,3,Maite Cáceres,7,2:09.282,1.32,0.103,1,18:10:55
+2023_7_Q2,Rodin Carlin,12,Megan Gilkes,7,2:09.556,1.594,0.274,1,18:15:37
+2023_7_Q2,ART Grand Prix,8,Carrie Schreiner,7,2:09.782,1.82,0.226,1,18:13:56
